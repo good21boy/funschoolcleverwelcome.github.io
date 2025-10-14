@@ -1,1 +1,0 @@
-# funschoolcleverwelcome.github.io
